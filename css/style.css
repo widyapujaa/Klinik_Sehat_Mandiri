@@ -1,0 +1,196 @@
+body{
+    background:#f5f7fb;
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+a {
+
+    text-decoration: none;
+    color: black;
+}
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:#fff;
+    position:fixed;
+    left:0;
+    top:0;
+    border-right:1px solid #e9ecef;
+    display:flex;
+    flex-direction:column;
+    padding:20px;
+}
+
+.logo{
+    padding-bottom:20px;
+    border-bottom:1px solid #eee;
+}
+
+.logo h4{
+    color:#20c997;
+    font-weight:700;
+    margin:0;
+}
+
+.logo small{
+    color:#6c757d;
+}
+
+.nav-link{
+    color:#555;
+    border-radius:12px;
+    padding:12px 15px;
+    margin-bottom:8px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    transition:.3s;
+}
+
+.nav-link i{
+    font-size:18px;
+}
+
+.nav-link:hover{
+    background:#e9faf5;
+    color:#20c997;
+}
+
+.nav-link.active{
+    background:#dff8ef;
+    color:#20c997;
+    font-weight:600;
+}
+
+.logout{
+    margin-top:auto;
+    border-top:1px solid #eee;
+    padding-top:15px;
+}
+.main-content {
+  margin-left: 250px;
+  padding: 2rem 1.5rem;
+  min-height: calc(100vh - 56px);
+  transition: all 0.3s;
+}
+
+/* Dashboard Styling */
+.dashboard-card{
+
+    transition:.25s;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 .7rem 1.5rem rgba(0,0,0,.12);
+
+}
+
+/* ===== Tambahan untuk Klinik Sehat Mandiri ===== */
+.sidebar{
+    overflow-y:auto;
+}
+
+.logo h4{
+    font-size:1.05rem;
+    letter-spacing:.3px;
+}
+
+.user-box{
+    margin-top:14px;
+    padding:10px 12px;
+    background:#f5f7fb;
+    border-radius:12px;
+    font-size:13px;
+}
+
+.user-box .nama{
+    font-weight:600;
+    color:#333;
+    line-height:1.2;
+}
+
+.dashboard-card{
+    box-shadow:0 .125rem .5rem rgba(0,0,0,.06);
+    border-radius:16px;
+}
+
+.dashboard-card a{
+    display:block;
+    color:inherit;
+}
+
+.dashboard-icon{
+    width:56px;
+    height:56px;
+    border-radius:14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:26px;
+    flex-shrink:0;
+}
+
+.bg-pasien{ background:#e7f1ff; color:#0d6efd; }
+.bg-antrean{ background:#fff3cd; color:#b58100; }
+.bg-periksa{ background:#cff4fc; color:#087990; }
+.bg-selesai{ background:#d1e7dd; color:#146c43; }
+.bg-obat{ background:#e0f8f0; color:#20c997; }
+.bg-resep{ background:#e8e0fa; color:#6f42c1; }
+.bg-uang{ background:#d1e7dd; color:#198754; }
+.bg-user{ background:#fff3cd; color:#b58100; }
+.bg-warning-card{ background:#f8d7da; color:#dc3545; }
+
+.card-title-dashboard{
+    color:#6c757d;
+    font-size:14px;
+}
+
+.card-value-dashboard{
+    font-weight:700;
+    margin:0;
+}
+
+.text-purple{ color:#6f42c1; }
+
+.dashboard-table{
+    border:0;
+    box-shadow:0 .125rem .5rem rgba(0,0,0,.06);
+    border-radius:16px;
+}
+
+.dashboard-table .card-header{
+    background:#fff;
+    font-weight:600;
+    border-bottom:1px solid #eee;
+    border-radius:16px 16px 0 0;
+}
+
+.badge-stok{
+    font-size:13px;
+}
+
+.info-label{
+    color:#6c757d;
+    font-size:13px;
+    margin-bottom:2px;
+}
+
+.info-value{
+    font-weight:600;
+    margin-bottom:12px;
+}
+
+.teks-panjang{
+    white-space:pre-line;
+}
+
+@media print{
+    .sidebar{ display:none; }
+    .main-content{ margin-left:0; }
+}
